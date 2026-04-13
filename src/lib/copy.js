@@ -3,16 +3,16 @@ export const copy = {
   checkoutUrl: "https://www.oriopay.app/p/prirodna-kozmetika",
 
   metadata: {
-    title: "Sprievodca prírodnou kozmetikou | PerfuMaria das Ervas",
+    title: "Sprievodca prírodnou kozmetikou",
     description:
-      "80 receptov na 100 % prírodnú kozmetiku, ktorú si môžete pripraviť doma. Overené a otestované receptúry pre osobné použitie alebo na rozbehnutie vlastného biznisu.",
+      "80 receptov na 100 % prírodnú kozmetiku, ktorú si môžete pripraviť doma. Overené a bezpečné receptúry pre starostlivosť o pleť a vyhnutie sa toxickým chemikáliám.",
   },
 
   hero: {
     headlineLine1: "80 receptov na",
     headlineHighlight: "PRÍRODNÚ KOZMETIKU",
     subheadline:
-      "Získajte prístup k tajným receptom na 100 % prírodnú kozmetiku, ktorú si hravo vyrobíte v pohodlí domova! Overené a otestované receptúry pre vašu osobnú potrebu alebo na rozbehnutie vlastného podnikania.",
+      "Získajte prístup k tajným receptom na 100 % prírodnú kozmetiku, ktorú si hravo vyrobíte v pohodlí domova! Overené a bezpečné receptúry na ochranu vašej pokožky pred toxickými chemikáliami.",
     cta: "CHCEM PRÍSTUP HNEĎ TERAZ!",
     imageAlt: "Sprievodca prírodnou kozmetikou",
     timerLabels: {
@@ -24,7 +24,7 @@ export const copy = {
   },
 
   story: {
-    text: "Teraz vám odovzdám praktického sprievodcu, ktorý ide priamo na vec, bez zbytočných komplikácií, no je mimoriadne spoľahlivý, aby ste si svoju 100 % prírodnú kozmetiku mohli vyrábať doma. Bez toho, aby ste minuli majland, bez závislosti od tisícok ingrediencií – a s možnosťou využívať ju pre seba, obdarovať svojich blízkych alebo ju dokonca predávať, ak si chcete vytvoriť nový zdroj príjmov!",
+    text: "Teraz vám odovzdám praktického sprievodcu, ktorý ide priamo na vec, bez zbytočných komplikácií, no je mimoriadne spoľahlivý, aby ste si svoju 100 % prírodnú kozmetiku mohli vyrábať doma. Bez toho, aby ste minuli majland, bez závislosti od tisícok ingrediencií – a s možnosťou vyrábať ju pre seba alebo ňou obdarovať svojich blízkych a užiť si zdravú a bezpečnú starostlivosť!",
     imageAlt: "Prírodná kozmetika",
   },
 
@@ -125,13 +125,13 @@ export const copy = {
     cta: "ZÍSKAŤ SPRIEVODCU HNEĎ TERAZ!",
     imageAlt: "Čo nájdete v sprievodcovi",
     items: [
-      "Viac ako 80 overených a otestovaných receptov – vrátane krémového peelingového mydla, suchého pleťového oleja, telového spreja, termoochrany na vlasy a rôznych ďalších nových receptúr.",
-      "Základy pre krémy, gély, šampóny a mydlá – naučíte sa vytvárať bezpečné a na mieru šité receptúry pre každý typ pleti a vlasov.",
-      "Kompletný sprievodca krok za krokom pre začiatočníkov aj pokročilých – osvojíte si všetko od základných konceptov až po tie najzložitejšie techniky.",
+      "Viac ako 80 overených a otestovaných receptov – vrátane krémového peelingového mydla, suchého pleťového oleja, telového spreja, termoochrany na vlasy a rôznych ďalších inovatívnych receptúr.",
+      "Základy pre krémy, gély, šampóny a mydlá – naučíte sa vytvárať bezpečné a na mieru šité prípravky pre každý typ pleti a vlasov.",
+      "Kompletný sprievodca krok za krokom pre začiatočníkov aj pokročilých – osvojíte si všetko od základných postupov až po tie najzložitejšie techniky.",
       "Katalóg ingrediencií – objavíte benefity rôznych prírodných surovín pre tvorbu vysoko efektívnej kozmetiky.",
       "Fytoterapia v kozmetológii – zistíte, ako využiť liečivé rastliny na zosilnenie účinkov vašej kozmetiky.",
       "Tajomstvá prírodného zloženia – úprava pH, konzervácia, výber surovín a ich efektívne kombinovanie.",
-      "Tipy pre domácu aj profesionálnu výrobu – vytvoríte si vlastné štúdio na výrobu prírodnej kozmetiky a zdokonalíte svoje techniky.",
+      "Tipy pre dokonalú domácu výrobu – premeňte svoju kuchyňu na bezpečné miesto na tvorbu čistej kozmetiky a zdokonaľte svoje techniky.",
       "Udržateľnosť a ohľaduplnosť k životnému prostrediu – naučíte sa vyrábať biologicky odbúrateľnú a ekologickú kozmetiku.",
     ],
   },
@@ -145,7 +145,7 @@ export const copy = {
         initials: "ZK",
         color: "#16a34a",
         stars: 5,
-        text: "Tohoto sprievodcu jednoducho milujem! Už som si vyrobila upokojujúci telový krém aj mydlo na tvár a sú neskutočné. Oveľa lepšie ako tie priemyselné produkty, ktoré som používala predtým. Vrelo odporúčam!",
+        text: "Tohoto sprievodcu jednoducho milujem! Už som si vyrobila upokojujúci telový krém aj mydlo na tvár a sú neskutočné. Oveľa lepšie ako tie komerčné produkty z drogérie, ktoré som používala predtým. Vrelo odporúčam!",
         source: "WhatsApp",
       },
       {
@@ -153,7 +153,7 @@ export const copy = {
         initials: "MV",
         color: "#0f766e",
         stars: 5,
-        text: "Ľudia, to je ale úžasný sprievodca! Recepty sú veľmi detailné a jednoduché na prípravu. Už som pár produktov predala kamarátkam a sú z nich nadšené. Stojí to za každý cent!",
+        text: "Ľudia, to je ale úžasný sprievodca! Recepty sú veľmi detailné a jednoduché na prípravu. Už som dokonca pár produktov vyrobila pre kamarátky a sú z nich nadšené. Stojí to za každý cent!",
         source: "WhatsApp",
       },
       {
@@ -169,18 +169,18 @@ export const copy = {
         initials: "DB",
         color: "#b45309",
         stars: 5,
-        text: "Aká skvelá investícia! Vďaka sprievodcovi som sa naučila robiť tuhý šampón aj kondicionér. Moje vlasy sú oveľa zdravšie a každý mesiac ušetrím nemalé peniaze. Ďakujem vám!",
+        text: "Aká skvelá investícia! Vďaka sprievodcovi som sa naučila robiť vlastný tuhý šampón aj kondicionér. Moje vlasy sú teraz oveľa zdravšie a každý mesiac ušetrím nemalé peniaze. Ďakujem vám!",
         source: "WhatsApp",
       },
     ],
   },
 
   autonomyIntro: {
-    text1: "So Sprievodcom prírodnou kozmetikou sa naučíte vyrábať si kozmetiku úplne od piky.",
-    text2: "Krok za krokom vám ukáže, ako vyberať prírodné ingrediencie, ako prispôsobovať receptúry pre rôzne typy pleti a vlasov a ako si produkty personalizovať presne podľa vašich potrieb.",
-    text3: "Okrem toho získate istotu a sebestačnosť pri formulovaní zloženia. Budete môcť testovať a upravovať recepty tak, aby ste vytvorili jedinečné produkty s vaším vlastným rukopisom. Vďaka podrobnému katalógu prírodných surovín spoznáte tie najlepšie ingrediencie a naučíte sa vytvárať ideálne kombinácie pre každý kozmetický produkt.",
+    text1: "So Sprievodcom prírodnou kozmetikou sa naučíte vyrábať si vlastnú kozmetiku úplne od nuly.",
+    text2: "Krok za krokom vám ukáže, ako správne vyberať prírodné ingrediencie, ako upravovať receptúry pre rôzne typy pleti a vlasov a ako si produkty prispôsobiť presne na mieru svojim potrebám.",
+    text3: "Získate tiež istotu a sebestačnosť pri výrobe. Budete môcť experimentovať a upravovať recepty tak, aby ste vytvorili jedinečné produkty s vaším vlastným rukopisom. Vďaka podrobnému katalógu prírodných surovín spoznáte tie najlepšie ingrediencie a zistíte, aká kombinácia je pre ktorý kozmetický produkt absolútne ideálna.",
     cta: "ZÍSKAŤ SPRIEVODCU HNEĎ TERAZ!",
-    imageAlt: "Nezávislosť v prírodnej kozmetike",
+    imageAlt: "Nezávislosť pri výrobe prírodnej kozmetiky",
   },
 
   benefitsList: {
@@ -193,59 +193,59 @@ export const copy = {
       },
       {
         bold: "Zistíte, ako si správne vybrať",
-        rest: " ingrediencie presne pre vašu potrebu.",
+        rest: " tie správne ingrediencie na akýkoľvek účel.",
       },
       {
-        bold: "Zbavíte sa závislosti od priemyselnej kozmetiky a",
-        rest: " vytvoríte si vlastné receptúry na mieru.",
+        bold: "Osamostatníte sa od komerčnej kozmetiky z drogérií a",
+        rest: " vyviniete si vlastné receptúry na mieru.",
       },
       {
         bold: "Ponoríte sa do fytoterapie v kozmetológii",
-        rest: " a naplno využijete terapeutické vlastnosti liečivých rastlín.",
+        rest: " a naplno využijete liečivé účinky bylín.",
       },
       {
         bold: "Znížite svoje výdavky",
-        rest: " výrobou vlastnej kozmetiky bez toho, aby ste robili kompromisy v kvalite.",
+        rest: " tým, že si vyrobíte vlastnú kozmetiku bez toho, aby ste robili kompromisy v kvalite.",
       },
       {
         bold: "Získate prístup k profesionálnym receptúram",
-        rest: " a naučíte sa bezpečne vytvárať tie najlepšie produkty.",
+        rest: " a naučíte sa bezpečne vyrábať tie najlepšie produkty.",
       },
       {
-        bold: "Vyniknete na trhu s prírodnou krásou,",
-        rest: " ktorý neustále rastie a ktorý si cení udržateľné produkty.",
+        bold: "Doprajete svojej pleti tú najlepšiu starostlivosť,",
+        rest: " pretože presne viete, aké čisté ingrediencie do nej dávate.",
       },
       {
-        bold: "Zistíte, ako si vybudovať domáci kozmetický ateliér,",
-        rest: " spolu s praktickými tipmi na usporiadanie pracovného priestoru.",
+        bold: "Ochránite zdravie svojej rodiny",
+        rest: " vďaka produktom bez škodlivých konzervantov a umelých farbív.",
       },
     ],
   },
 
   economy: {
-    headline: "Šetrenie aj príležitosť na podnikanie na prírodnom trhu!",
-    text1: "Tvorba vlastnej prírodnej kozmetiky je skvelou príležitosťou, ako ušetriť a zároveň si otvoriť dvierka k podnikaniu. So Sprievodcom prírodnou kozmetikou sa naučíte vyrábať kozmetiku vysokej kvality za nízku cenu. Vyhnete sa tak prehnaným maržiam konvenčných produktov a začnete investovať do cenovo dostupných a účinných prírodných surovín.",
-    text2: "Ak uvažujete nad vlastným biznisom, toto je váš cenný manuál na vybudovanie udržateľného a ziskového podnikania. Vďaka exkluzívnym receptúram a praktickým tipom týkajúcim sa konzervácie, balenia a predaja si môžete vytvoriť svoju vlastnú značku prírodnej kozmetiky. Môžete tak ponúkať ručne robené produkty, ktoré idú ruka v ruke s trendom uvedomelého a ekologického spotrebiteľského správania.",
+    headline: "Šetrenie a zdravá starostlivosť bez chémie!",
+    text1: "Výroba vlastnej prírodnej kozmetiky je najlepší spôsob, ako ochrániť svoju pokožku a zároveň výrazne ušetriť. So Sprievodcom prírodnou kozmetikou sa naučíte vyrábať kozmetiku najvyššej kvality za zlomok ceny, ktorú by ste zaplatili v obchode. Vyhnete sa tak predraženým a chemicky spracovaným komerčným produktom a začnete investovať do cenovo dostupných, čistých a účinných prírodných surovín.",
+    text2: "Je to váš cenný manuál pre prechod na zdravší životný štýl. Vďaka exkluzívnym receptúram budete mať plnú kontrolu nad tým, čo aplikujete na svoje telo. Môžete si tak užívať ručne robené produkty, ktoré sú bezpečné, ekologické a šetrné k vašej pokožke aj k životnému prostrediu.",
     cta: "ZÍSKAŤ SPRIEVODCU HNEĎ TERAZ!",
-    imageAlt: "Podnikanie na prírodnom trhu",
+    imageAlt: "Zdravá starostlivosť",
   },
 
   finalCta: {
     urgencyLabel: "POSLEDNÝ DEŇ NA OBJEDNÁVKU",
     urgencySub: "za akciovú cenu!",
     urgencyText:
-      "Toto je vaša posledná šanca využiť našu špeciálnu ponuku a stať sa súčasťou našej komunity s tisíckami spokojných študentiek!",
+      "Toto je vaša posledná šanca využiť našu špeciálnu ponuku a stať sa súčasťou našej komunity tisícok spokojných študentiek!",
     offerPrice: "8.90 €",
     button: "ZÍSKAŤ PRÍSTUP HNEĎ TERAZ!",
     productTitle: "Sprievodca prírodnou kozmetikou!",
     imageAlt: "Sprievodca prírodnou kozmetikou",
     bundleList: [
       "80 receptov na prírodnú kozmetiku",
-      "Kompletný študijný materiál",
-      "Náučný katalóg surovín",
+      "Kompletné výukové materiály",
+      "Edukčný katalóg surovín",
       "Komunita študentiek",
-      "Špecializovaná podpora pre vaše otázky",
-      "Zoznam dodávateľov",
+      "Odborná podpora pre vaše otázky",
+      "Zoznam overených dodávateľov",
     ],
     timerLabels: {
       days: "Dni",
@@ -256,8 +256,6 @@ export const copy = {
   },
 
   footer: {
-    tagline: "Objavte, ako vytvoriť tú najdokonalejšiu prírodnú kozmetiku!",
-    linkLabel: "Kompletný kurz prírodnej kozmetiky",
-    linkHref: "https://www.perfumariadaservas.shop",
+    tagline: "Objavte, ako si vyrobiť dokonalú prírodnú kozmetiku!",
   },
 };

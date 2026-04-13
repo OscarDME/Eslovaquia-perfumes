@@ -1,6 +1,6 @@
 // lib/copy.js
 export const copy = {
-  checkoutUrl: "https://www.oriopay.app/p/kozmetika-naturalna",
+  checkoutUrl: "https://www.oriopay.app/p/prirodna-kozmetika",
 
   metadata: {
     title: "Sprievodca prírodnou kozmetikou | PerfuMaria das Ervas",
